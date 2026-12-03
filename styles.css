@@ -1,2 +1,25 @@
+.holder {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 4px;
+}
 
-/* Your CSS Code here. */
+.item {
+    width: 80px;
+    height: 80px;
+    flex-shrink: 0;
+}
+
+.item:nth-child(1) {
+    background-color: red;
+}
+
+.item:nth-child(2) {
+    background-color: blue;
+}
+
+.item:nth-child(n+3) {
+    background-color: green;
+}
